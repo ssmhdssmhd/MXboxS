@@ -1,0 +1,8 @@
+<resources>
+    <color name="mm_background">#1d2025</color>
+    <color name="mm_window_background">#0A0B0E</color>
+    <color name="mm_accent">#007AFF</color>
+    <color name="mm_text_primary">#F3F5F9</color>
+    <color name="mm_text_secondary">#949BA8</color>
+    <color name="mm_dialog_background">#15171E</color>
+</resources>
